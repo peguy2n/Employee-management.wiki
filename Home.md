@@ -2,6 +2,8 @@ Welcome to the Employee-management wiki!
 Employee-management
 SQL Exercises/Employee management
 
+Employees.png
+
 Select the last name of all employees.
 
 Select the last name of all employees, without duplicates.
